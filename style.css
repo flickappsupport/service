@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{background:#faf9f6;color:#222531;font:17px/1.65 system-ui,sans-serif;max-width:800px;margin:auto;padding:0 5vw;box-sizing:content-box;overflow-wrap:anywhere}
+header,footer,nav,.logo{display:flex;align-items:center;gap:clamp(12px,3vw,30px)}
+header,footer{justify-content:space-between;font-size:15px;padding:24px 0;flex-wrap:wrap}
+header,details{border-bottom:1px solid #dededa}
+footer{border-top:1px solid #dededa}
+a{color:#a8370b;text-underline-offset:4px}
+nav a,.logo{color:inherit;text-decoration:none}
+[aria-current],a:hover{color:#b53a08;text-decoration:underline}
+.logo{font-size:25px;font-weight:850;letter-spacing:-1px;gap:10px}
+b{background:#ff6928;border-radius:11px;line-height:36px;width:36px;text-align:center;font-style:italic}
+main{margin:clamp(44px,8vw,86px) auto}
+small{font-size:13px;font-weight:700;letter-spacing:1px;color:#9c350e;text-transform:uppercase}
+h1,h2{line-height:1.13;letter-spacing:-.04em}
+h1{font-size:clamp(40px,7vw,64px);margin:12px 0}
+h2{margin:44px 0 14px;font-size:26px}
+p{color:#52545d;margin:10px 0 18px}
+.lead{font-size:21px}
+section{padding:clamp(20px,5vw,38px);margin:38px 0;background:#fff;border:1px solid #e7e5df;border-radius:22px;scroll-margin-top:18px}
+section h2{margin-top:0}
+section p:last-child{margin-bottom:0}
+.button{display:inline-block;background:#222531;color:white;border-radius:12px;font-weight:650;font-size:16px;padding:12px 22px;text-decoration:none}
+.button:hover{background:#9c350e;color:white}
+summary{cursor:pointer;font-weight:630;padding:20px 0}
+:target{border-color:#ed692f}
+@media(max-width:450px){header,footer{font-size:14px}body{font-size:16px}.lead{font-size:18px}}

@@ -1,12 +1,3 @@
-# Flick Support Pages
+# Flick for Android
 
-Static pages for App Store Connect and in-app links.
-
-| Page | URL (GitHub Pages) |
-|------|---------------------|
-| Support | `https://flickappsupport.github.io/service/` |
-| Privacy | `https://flickappsupport.github.io/service/privacy/privacy.html` |
-
-Enable **GitHub Pages** on this repo: Settings → Pages → Deploy from branch `main` / root.
-
-Contact: support@flickapp.io
+Static Google Play support site. Publish this directory at https://flickappsupport.github.io/service/ with the existing terms and privacy paths. Account deletion requests start at https://flickappsupport.github.io/service/#delete-account .

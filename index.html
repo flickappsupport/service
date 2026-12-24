@@ -1,196 +1,28 @@
-<!DOCTYPE html>
-<html class="dark" lang="en">
-<head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>Flick — Support</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-  <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "primary": "#ff0080",
-            "primary-soft": "#ff6ba5",
-            "accent": "#a855f7",
-            "background-dark": "#0d0d12",
-            "surface": "#16161e",
-            "surface-high": "#191820",
-            "on-surface-variant": "#8c8c99",
-          },
-          fontFamily: {
-            "display": ["Plus Jakarta Sans", "sans-serif"],
-          },
-          borderRadius: {
-            "DEFAULT": "0.5rem",
-            "lg": "1rem",
-            "xl": "1.25rem",
-            "2xl": "1.5rem",
-            "3xl": "2rem",
-            "full": "9999px"
-          },
-        },
-      },
-    }
-  </script>
-  <style>
-    body {
-      background: radial-gradient(circle at 50% 0%, rgba(255, 0, 128, 0.14) 0%, #0d0d12 65%);
-      min-height: max(884px, 100dvh);
-      color: rgba(255, 255, 255, 0.92);
-      overflow-x: hidden;
-    }
-    .glass-panel {
-      background: rgba(22, 22, 30, 0.72);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-    }
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-    }
-    .glow-pink {
-      box-shadow: 0 0 32px rgba(255, 0, 128, 0.12);
-    }
-    .wordmark {
-      background: linear-gradient(120deg, #ff0080, #a855f7);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    .faq-answer { display: none; }
-    .faq-item.open .faq-answer { display: block; }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
-  </style>
-</head>
-<body class="font-display selection:bg-primary selection:text-white">
-
-  <header class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4">
-    <button class="flex items-center justify-center text-white/80 hover:text-primary-soft transition-colors" onclick="history.back()" aria-label="Go back">
-      <span class="material-symbols-outlined">arrow_back</span>
-    </button>
-    <div class="w-10"></div>
-  </header>
-
-  <main class="flex flex-col items-center min-h-screen px-6 pt-20 pb-16">
-    <div class="w-full max-w-lg">
-
-      <div class="text-center mb-12">
-        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-4 wordmark">Flick</h1>
-        <p class="text-on-surface-variant text-lg opacity-80">
-          How can we help you today?
-        </p>
-      </div>
-
-      <div class="glass-panel rounded-3xl p-8 md:p-10 flex flex-col items-center gap-6 shadow-2xl glow-pink mb-10">
-        <div class="w-20 h-20 rounded-full bg-surface-high flex items-center justify-center ring-1 ring-primary/20">
-          <span class="material-symbols-outlined text-primary text-4xl">support_agent</span>
-        </div>
-
-        <div class="space-y-1 w-full text-center">
-          <p class="text-on-surface-variant text-xs uppercase tracking-[0.2em]">Email Support</p>
-          <a class="text-primary-soft font-semibold text-xl md:text-2xl hover:underline break-all" href="mailto:support@flickapp.io">support@flickapp.io</a>
-        </div>
-
-        <p class="text-sm text-white/50 text-center leading-relaxed">
-          Include your account email and a brief description of the issue. We typically respond within 1–2 business days.
-        </p>
-      </div>
-
-      <div class="mb-4">
-        <p class="mb-3 px-1 text-xs font-semibold uppercase tracking-wide text-white/40">Frequently Asked</p>
-        <div class="space-y-2" id="faq-list">
-          <div class="faq-item glass-panel rounded-2xl overflow-hidden">
-            <button class="faq-toggle flex w-full items-center justify-between px-4 py-4 text-left" type="button">
-              <span class="text-sm font-semibold pr-4">How do gems work?</span>
-              <span class="material-symbols-outlined text-white/35 faq-chevron transition-transform">expand_more</span>
-            </button>
-            <div class="faq-answer px-4 pb-4 text-sm leading-relaxed text-white/60">
-              Gems are the in-app currency. Each creation costs a set number of gems based on the template. You can recharge gems from your profile or subscribe to Flick Pro for unlimited generations.
-            </div>
-          </div>
-
-          <div class="faq-item glass-panel rounded-2xl overflow-hidden">
-            <button class="faq-toggle flex w-full items-center justify-between px-4 py-4 text-left" type="button">
-              <span class="text-sm font-semibold pr-4">My generation failed — what do I do?</span>
-              <span class="material-symbols-outlined text-white/35 faq-chevron transition-transform">expand_more</span>
-            </button>
-            <div class="faq-answer px-4 pb-4 text-sm leading-relaxed text-white/60">
-              Tap Retry on the failed task in Task Center. If it keeps failing, try a clearer, well-lit photo with your face fully visible. Contact support if the issue persists.
-            </div>
-          </div>
-
-          <div class="faq-item glass-panel rounded-2xl overflow-hidden">
-            <button class="faq-toggle flex w-full items-center justify-between px-4 py-4 text-left" type="button">
-              <span class="text-sm font-semibold pr-4">How long does generation take?</span>
-              <span class="material-symbols-outlined text-white/35 faq-chevron transition-transform">expand_more</span>
-            </button>
-            <div class="faq-answer px-4 pb-4 text-sm leading-relaxed text-white/60">
-              Images typically take 10–30 seconds. Videos can take 1–3 minutes depending on template and server load. Pro subscribers get priority processing.
-            </div>
-          </div>
-
-          <div class="faq-item glass-panel rounded-2xl overflow-hidden">
-            <button class="faq-toggle flex w-full items-center justify-between px-4 py-4 text-left" type="button">
-              <span class="text-sm font-semibold pr-4">How do I cancel Flick Pro?</span>
-              <span class="material-symbols-outlined text-white/35 faq-chevron transition-transform">expand_more</span>
-            </button>
-            <div class="faq-answer px-4 pb-4 text-sm leading-relaxed text-white/60">
-              Open the App Store → your Apple ID → Subscriptions → Flick Pro → Cancel. Your access continues until the end of the current billing period.
-            </div>
-          </div>
-
-          <div class="faq-item glass-panel rounded-2xl overflow-hidden">
-            <button class="faq-toggle flex w-full items-center justify-between px-4 py-4 text-left" type="button">
-              <span class="text-sm font-semibold pr-4">Is my photo data private?</span>
-              <span class="material-symbols-outlined text-white/35 faq-chevron transition-transform">expand_more</span>
-            </button>
-            <div class="faq-answer px-4 pb-4 text-sm leading-relaxed text-white/60">
-              Yes. Your photos are processed only for the AI task you submitted and are not sold or shared beyond what is needed to complete your request. See our
-              <a class="text-primary-soft hover:underline" href="privacy/privacy.html">Privacy Policy</a>.
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="glass-panel p-6 rounded-2xl text-left border-l-2 border-l-primary/60">
-          <span class="material-symbols-outlined text-primary mb-4 block">speed</span>
-          <h3 class="text-lg font-bold mb-1">Fast Response</h3>
-          <p class="text-on-surface-variant text-sm leading-relaxed">Our team typically responds within 1–2 business days.</p>
-        </div>
-        <div class="glass-panel p-6 rounded-2xl text-left border-l-2 border-l-accent/40">
-          <span class="material-symbols-outlined text-primary/80 mb-4 block">lock</span>
-          <h3 class="text-lg font-bold mb-1">Secure &amp; Private</h3>
-          <p class="text-on-surface-variant text-sm leading-relaxed">All support inquiries are handled confidentially.</p>
-        </div>
-      </div>
-
-      <p class="text-center text-xs text-white/30 mt-10">
-        © 2026 Flick ·
-        <a class="hover:text-primary-soft" href="privacy/privacy.html">Privacy Policy</a>
-      </p>
-
-    </div>
-  </main>
-
-  <div class="fixed top-0 left-0 w-full h-full pointer-events-none -z-10">
-    <div class="absolute top-[-10%] right-[-10%] w-[40%] h-[40%] bg-primary opacity-5 blur-[120px] rounded-full"></div>
-    <div class="absolute bottom-[-10%] left-[-10%] w-[30%] h-[30%] bg-accent opacity-5 blur-[100px] rounded-full"></div>
-  </div>
-
-  <script>
-    document.querySelectorAll('.faq-toggle').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var item = btn.closest('.faq-item');
-        var wasOpen = item.classList.contains('open');
-        document.querySelectorAll('.faq-item').forEach(function (el) { el.classList.remove('open'); });
-        if (!wasOpen) item.classList.add('open');
-      });
-    });
-  </script>
-</body>
-</html>
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How can we help? · Flick for Android</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><a class="logo" href="https://flickappsupport.github.io/service/"><b>F</b>Flick</a><nav><a href="https://flickappsupport.github.io/service/" aria-current="page">Support</a><a href="https://flickappsupport.github.io/service/privacy/privacy.html">Privacy</a><a href="https://flickappsupport.github.io/service/terms/terms.html">Terms</a></nav></header>
+<main><small>Flick for Android</small>
+<h1>How can we help?</h1>
+<p class="lead">Get help signing in, creating with your photos or tracking a Google Play purchase.</p>
+<section><h2>Contact Flick</h2>
+<p>Tell us your Android version, Flick version and what happened. Include an error message if available. Never send passwords, verification codes, payment card details or private photos.</p>
+<a class="button" href="mailto:spitzerkonopacky711@gmail.com?subject=Flick%20Android%20support">Email support ↗</a>
+<p><a href="mailto:spitzerkonopacky711@gmail.com">spitzerkonopacky711@gmail.com</a></p></section>
+<h2>Common questions</h2>
+<details><summary>How do I get back to my account?</summary><p>Sign in with the same Google account you used when you first opened Flick. If you have several accounts on your device, check which one you selected.</p></details>
+<details><summary>Why is my creation taking longer?</summary><p>Check your connection and look for the existing task before submitting it again. If it stays stuck, contact us with the approximate time and task ID, if shown.</p></details>
+<details><summary>My purchase hasn’t appeared. What should I do?</summary><p>Check your <a href="https://play.google.com/store/account/orderhistory">Play order history</a>. If payment is complete but an item is missing, send support your Google Play order ID and purchase date. Please avoid buying it again while we investigate.</p></details>
+<details><summary>How do I cancel or request a refund?</summary><p>Manage renewals under <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. For refund options, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund guide</a>.</p></details>
+<section id="delete-account"><h2>Delete your Flick account and data</h2>
+<p>You can make a request here without installing the app. Email <a href="mailto:spitzerkonopacky711@gmail.com">spitzerkonopacky711@gmail.com</a> from the address you use to sign in. Use the subject “Delete my Flick account”. To delete a particular creation only, identify the task instead.</p>
+<p>We verify account ownership before removing your Flick profile, sign-in association, creations and related data held by our processing partners. This does not delete your Google account. We delete or anonymise personal information within 30 days of account deletion, except records such as payment information that must be retained by law.</p>
+<p>Manage any active subscription separately in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Uninstalling Flick does not cancel a subscription.</p>
+<a class="button" href="mailto:spitzerkonopacky711@gmail.com?subject=Delete%20my%20Flick%20account&amp;body=Please%20delete%20my%20Flick%20account%20and%20associated%20data.">Request deletion ↗</a></section>
+</main>
+<footer>© 2026 Flick <a href="https://flickappsupport.github.io/service/#delete-account">Delete account</a></footer>
+</body></html>
